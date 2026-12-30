@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#006600" />
+    <meta name="description" content="Secure file storage with post-quantum encryption. Store documents, forms, and chat securely." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="manifest" href="/manifest.es.webmanifest" hreflang="es" />
+    <link rel="manifest" href="/manifest.fr.webmanifest" hreflang="fr" />
+    <link rel="manifest" href="/manifest.de.webmanifest" hreflang="de" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <title>SeraVault</title>
+    <!-- Build version. Written by scripts/increment-sw-version.cjs and read by
+         /app-boot.js. It lives in a meta tag (data, not code) so the page needs
+         no inline script, which lets the CSP drop script-src 'unsafe-inline'. -->
+    <meta name="app-version" content="1.1.100" />
+    <!-- Version check + service-worker registration. Must stay a classic,
+         blocking script in <head>: it has to run before any app code loads. -->
+    <script src="/app-boot.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
